@@ -5,14 +5,9 @@
 
 **[portfólio](https://joaotapparo.com/)** &nbsp;·&nbsp; **[linkedin](https://www.linkedin.com/in/joao-tapparo-46518821b/)** &nbsp;·&nbsp; **[e-mail](mailto:joaotapparo@protonmail.com)** &nbsp;·&nbsp; **[instagram](https://www.instagram.com/joao_tapparo/)**
 
-### anota
+---
 
-Tarefas, hábitos e água: web, app iOS offline-first e API no Cloudflare Workers.
-Do protocolo de marca ao último pixel, o design é todo meu.
-
-**[abrir o projeto](https://github.com/joaotapparo/anota)** &nbsp;·&nbsp; **[design interativo no navegador](https://joaotapparo.github.io/anota/ios/)** &nbsp;·&nbsp; **[a marca](https://github.com/joaotapparo/anota/blob/main/design/r11/marca.html)**
-
-### mais projetos
+### destaques
 
 <div>
 <a href="https://github.com/joaotapparo/eifel-ring-webots"><picture>
