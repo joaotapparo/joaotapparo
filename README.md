@@ -22,6 +22,7 @@ Do protocolo de marca ao último pixel, o design é todo meu.
 
 ## mais projetos <sub>webots · dados · swift · linux</sub>
 
+<div>
 <a href="https://github.com/joaotapparo/eifel-ring-webots"><picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/joaotapparo/joaotapparo/main/assets/cartao-webots-escuro.png">
   <img width="49.4%" alt="eifel-ring-webots · um carro de F1 que enxerga a linha" src="https://raw.githubusercontent.com/joaotapparo/joaotapparo/main/assets/cartao-webots-claro.png">
@@ -38,7 +39,6 @@ Do protocolo de marca ao último pixel, o design é todo meu.
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/joaotapparo/joaotapparo/main/assets/cartao-energia-escuro.png">
   <img width="49.4%" alt="energia · quanto custa deixar ligado?" src="https://raw.githubusercontent.com/joaotapparo/joaotapparo/main/assets/cartao-energia-claro.png">
 </picture></a>
-
-<img alt="O carro no Karussell, seguindo a linha" src="https://raw.githubusercontent.com/joaotapparo/eifel-ring-webots/main/docs/imagens/corrida.gif">
+</div>
 
 <sub>Outros: [arch-dualboot-homeserver](https://github.com/joaotapparo/arch-dualboot-homeserver) · [jailbreak-kindle](https://github.com/joaotapparo/jailbreak-kindle) · [navy-red-theme](https://github.com/joaotapparo/navy-red-theme) · [dotfiles](https://github.com/joaotapparo/dotfiles)</sub>
