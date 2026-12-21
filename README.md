@@ -5,22 +5,13 @@
 
 **[portfólio](https://joaotapparo.com/)** &nbsp;·&nbsp; **[linkedin](https://www.linkedin.com/in/joao-tapparo-46518821b/)** &nbsp;·&nbsp; **[e-mail](mailto:joaotapparo@protonmail.com)** &nbsp;·&nbsp; **[instagram](https://www.instagram.com/joao_tapparo/)**
 
-## anota <sub>tarefas · hábitos · água</sub>
+### anota
 
-Sistema pessoal de tarefas, hábitos e água: web, app iOS offline-first e API no Cloudflare Workers.
+Tarefas, hábitos e água: web, app iOS offline-first e API no Cloudflare Workers.
 Do protocolo de marca ao último pixel, o design é todo meu.
 
 **[abrir o projeto](https://github.com/joaotapparo/anota)** &nbsp;·&nbsp; **[design interativo no navegador](https://joaotapparo.github.io/anota/ios/)** &nbsp;·&nbsp; **[a marca](https://github.com/joaotapparo/anota/blob/main/design/r11/marca.html)**
-
-<p>
-  <img width="49.4%" alt="Hoje: concluir, arrastar e capturar" src="https://raw.githubusercontent.com/joaotapparo/anota/main/design/gifs/ios-hoje.gif">
-  <img width="49.4%" alt="Captura com o parser ao vivo" src="https://raw.githubusercontent.com/joaotapparo/anota/main/design/gifs/ios-captura.gif">
-  <br>
-  <img width="49.4%" alt="Widgets marcam feito sem abrir o app" src="https://raw.githubusercontent.com/joaotapparo/anota/main/design/gifs/ios-widgets.gif">
-  <img width="49.4%" alt="Offline: as ações vão para a fila e sobem quando a rede volta" src="https://raw.githubusercontent.com/joaotapparo/anota/main/design/gifs/ios-offline.gif">
-</p>
-
-## mais projetos <sub>webots · dados · swift · linux</sub>
+### mais projetos
 
 <div>
 <a href="https://github.com/joaotapparo/eifel-ring-webots"><picture>
