@@ -1,75 +1,44 @@
-<div align="left">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/joaotapparo/joaotapparo/main/assets/hero-escuro.png">
+  <img alt="João Tápparo · engenharia de software · do servidor ao bolso, software que eu uso todo dia." src="https://raw.githubusercontent.com/joaotapparo/joaotapparo/main/assets/hero-claro.png">
+</picture>
 
+**[portfólio](https://joaotapparo.com/)** &nbsp;·&nbsp; **[linkedin](https://www.linkedin.com/in/joao-tapparo-46518821b/)** &nbsp;·&nbsp; **[e-mail](mailto:joaotapparo@protonmail.com)** &nbsp;·&nbsp; **[instagram](https://www.instagram.com/joao_tapparo/)**
 
-**joão tápparo · engenheiro de software · campinas, sp**
+## anota <sub>tarefas · hábitos · água</sub>
 
-# Do servidor ao bolso, *software que eu uso todo dia.*
+Sistema pessoal de tarefas, hábitos e água: web, app iOS offline-first e API no Cloudflare Workers.
+Do protocolo de marca ao último pixel, o design é todo meu.
 
-Eu projeto e construo produtos inteiros: a API, o app, o design e a marca.
-Abaixo está o que eu mais gosto de mostrar.
+**[abrir o projeto](https://github.com/joaotapparo/anota)** &nbsp;·&nbsp; **[design interativo no navegador](https://joaotapparo.github.io/anota/ios/)** &nbsp;·&nbsp; **[a marca](https://github.com/joaotapparo/anota/blob/main/design/r11/marca.html)**
 
-[portfolio](https://joaotapparo.com/) · [linkedin](https://www.linkedin.com/in/joao-tapparo-46518821b/) · [e-mail](mailto:joaotapparo@protonmail.com)
+<p>
+  <img width="49.4%" alt="Hoje: concluir, arrastar e capturar" src="https://raw.githubusercontent.com/joaotapparo/anota/main/design/gifs/ios-hoje.gif">
+  <img width="49.4%" alt="Captura com o parser ao vivo" src="https://raw.githubusercontent.com/joaotapparo/anota/main/design/gifs/ios-captura.gif">
+  <br>
+  <img width="49.4%" alt="Widgets marcam feito sem abrir o app" src="https://raw.githubusercontent.com/joaotapparo/anota/main/design/gifs/ios-widgets.gif">
+  <img width="49.4%" alt="Offline: as ações vão para a fila e sobem quando a rede volta" src="https://raw.githubusercontent.com/joaotapparo/anota/main/design/gifs/ios-offline.gif">
+</p>
 
-</div>
+## mais projetos <sub>webots · dados · swift · linux</sub>
 
----
+<a href="https://github.com/joaotapparo/eifel-ring-webots"><picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/joaotapparo/joaotapparo/main/assets/cartao-webots-escuro.png">
+  <img width="49.4%" alt="eifel-ring-webots · um carro de F1 que enxerga a linha" src="https://raw.githubusercontent.com/joaotapparo/joaotapparo/main/assets/cartao-webots-claro.png">
+</picture></a>
+<a href="https://github.com/joaotapparo/mceq-beyondarena"><picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/joaotapparo/joaotapparo/main/assets/cartao-mceq-escuro.png">
+  <img width="49.4%" alt="mceq-beyondarena · ajuste fino ou padrão?" src="https://raw.githubusercontent.com/joaotapparo/joaotapparo/main/assets/cartao-mceq-claro.png">
+</picture></a>
+<a href="https://github.com/joaotapparo/smartCapital-iOS"><picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/joaotapparo/joaotapparo/main/assets/cartao-smartcapital-escuro.png">
+  <img width="49.4%" alt="smartCapital-iOS · SmartCapital, decisão no bolso" src="https://raw.githubusercontent.com/joaotapparo/joaotapparo/main/assets/cartao-smartcapital-claro.png">
+</picture></a>
+<a href="https://github.com/joaotapparo/energia"><picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/joaotapparo/joaotapparo/main/assets/cartao-energia-escuro.png">
+  <img width="49.4%" alt="energia · quanto custa deixar ligado?" src="https://raw.githubusercontent.com/joaotapparo/joaotapparo/main/assets/cartao-energia-claro.png">
+</picture></a>
 
-## 01 · destaque <sub>anota · tarefas, hábitos e água</sub>
+<img alt="O carro no Karussell, seguindo a linha" src="https://raw.githubusercontent.com/joaotapparo/eifel-ring-webots/main/docs/imagens/corrida.gif">
 
-Sistema pessoal de tarefas, hábitos e água: web fino, app iOS offline-first e API no Cloudflare Workers com D1.
-O design é todo meu, do protocolo de marca ao último pixel.
-
-**[→ abrir o projeto](https://github.com/joaotapparo/anota)** · **[→ design interativo no navegador](https://joaotapparo.github.io/anota/ios/)**
-
-| | |
-|:---:|:---:|
-| <img src="https://raw.githubusercontent.com/joaotapparo/anota/main/design/gifs/ios-hoje.gif" width="280" alt="Hoje: concluir, arrastar e capturar" /> | <img src="https://raw.githubusercontent.com/joaotapparo/anota/main/design/gifs/ios-captura.gif" width="280" alt="Captura com o parser ao vivo" /> |
-| <sub>hoje · concluir, arrastar e capturar</sub> | <sub>captura · parser pt-BR ao vivo</sub> |
-| <img src="https://raw.githubusercontent.com/joaotapparo/anota/main/design/gifs/ios-widgets.gif" width="280" alt="Widgets marcam feito sem abrir o app" /> | <img src="https://raw.githubusercontent.com/joaotapparo/anota/main/design/gifs/ios-offline.gif" width="280" alt="Offline: ações vão para a fila e sobem quando a rede volta" /> |
-| <sub>widgets · marcam feito sem abrir o app</sub> | <sub>offline · fila que sobe quando a rede volta</sub> |
-
-A direção visual mais recente, **Sprawl** (papel contra preto, mono técnica e uma estrela de quatro pontas
-desenhada em 3D a cada quadro): [três telas de iPhone](https://joaotapparo.github.io/anota/r11/ios/index.html) ·
-[marca e construção da estrela](https://github.com/joaotapparo/anota/blob/main/design/r11/marca.html)
-
----
-
-## 02 · mais projetos <sub>webots · dados · linux · swift</sub>
-
-| | projeto | o que é |
-|:---:|:---|:---|
-| 01 | [eifel-ring-webots](https://github.com/joaotapparo/eifel-ring-webots) | Carro F1 segue linha no Webots só pela câmera, em Python puro. Pista de 8 m inspirada na Nordschleife; para sozinho no fim. |
-| 02 | [mceq-beyondarena](https://github.com/joaotapparo/mceq-beyondarena) | Reanálise de 142 datasets: ajuste de hiperparâmetros versus configuração padrão em dados tabulares. Projeto final na PUC-Campinas, com artigo em template ACM. |
-| 03 | [smartCapital-iOS](https://github.com/joaotapparo/smartCapital-iOS) | App iOS em SwiftUI com recomendações por IA, arquitetura por features e componentes reutilizáveis. |
-| 04 | [energia](https://github.com/joaotapparo/energia) | Mede o consumo do PC no Linux (Intel RAPL + `nvidia-smi`) e estima o custo mensal de deixá-lo ligado 24/7. |
-| 05 | [arch-dualboot-homeserver](https://github.com/joaotapparo/arch-dualboot-homeserver) | Arch Linux + Windows 11 no mesmo disco: home server e workstation, com checklist aberto. |
-| 06 | [jailbreak-kindle](https://github.com/joaotapparo/jailbreak-kindle) | Jailbreak do Kindle básico com KOReader, SimpleUI e screensavers próprios. |
-
-<img src="https://raw.githubusercontent.com/joaotapparo/eifel-ring-webots/main/docs/imagens/corrida.gif" width="100%" alt="O carro no Karussell" />
-
----
-
-## 03 · camadas <sub>o que eu uso para construir</sub>
-
-| camada | ferramentas |
-|:---|:---|
-| `produto` | TypeScript · Swift · SwiftUI · Node |
-| `api` | Cloudflare Workers · D1 · Python |
-| `sistema` | C · Java · Linux (Arch, bspwm) · systemd |
-| `dados` | SQLite · MongoDB · Jupyter |
-| `design` | HTML/CSS puro · canvas e WebGL · identidade visual |
-
----
-
-## 04 · agora <sub>em andamento</sub>
-
-- **anota** · direção Sprawl aprovada no web; a marca está em revisão
-- **pitlane** · app iOS de Fórmula 1 com widgets de tela inicial
-
----
-
-<div align="left">
-
-<sub>joão tápparo · campinas — sp · [voltar ao topo](#readme)</sub>
-
-</div>
+<sub>Outros: [arch-dualboot-homeserver](https://github.com/joaotapparo/arch-dualboot-homeserver) · [jailbreak-kindle](https://github.com/joaotapparo/jailbreak-kindle) · [navy-red-theme](https://github.com/joaotapparo/navy-red-theme) · [dotfiles](https://github.com/joaotapparo/dotfiles)</sub>
